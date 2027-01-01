@@ -1,0 +1,39 @@
+name: Terbitkan rilis SARECUT
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - "chunks/**"
+      - ".github/workflows/release.yml"
+permissions:
+  contents: write
+jobs:
+  rilis:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Rakit dan verifikasi file
+        run: |
+          set -euo pipefail
+          mkdir -p dist
+          cat chunks/SARECUT.apk.part* > dist/SARECUT.apk
+          cat chunks/SARECUT-Setup-1.2.0.exe.part* > dist/SARECUT-Setup-1.2.0.exe
+          cat chunks/SARECUT-1.2.0-portable.zip.part* > dist/SARECUT-1.2.0-portable.zip
+          cat chunks/SARECUT_AKSARA_SUNDA_LANGUAGE_PACK.zip.part* > dist/SARECUT_AKSARA_SUNDA_LANGUAGE_PACK.zip
+          echo "854567eb30df4acabd48d6f40576259d34742c722ce47cc0ec6c5606c740786f  dist/SARECUT.apk" | sha256sum -c -
+          echo "87eb7da8bd30a7fb4dacfefe19620cad069b8e8435808033fafb833890ae8b5f  dist/SARECUT-Setup-1.2.0.exe" | sha256sum -c -
+          echo "2a203190bc943efa37da69cd34878e573bcdd575318dca26719f4a7fd79945db  dist/SARECUT-1.2.0-portable.zip" | sha256sum -c -
+          echo "7f5796df61a74e9aac239f84a3ef2f3e2c00edd3715636af48dec76475517d87  dist/SARECUT_AKSARA_SUNDA_LANGUAGE_PACK.zip" | sha256sum -c -
+          ls -lh dist
+      - name: Terbitkan Release v1.2.0
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          if gh release view v1.2.0 >/dev/null 2>&1; then
+            gh release upload v1.2.0 dist/* --clobber
+            gh release edit v1.2.0 --title "SARECUT 1.2.0" --notes-file release-notes.md
+          else
+            gh release create v1.2.0 dist/* --title "SARECUT 1.2.0" --notes-file release-notes.md
+          fi
