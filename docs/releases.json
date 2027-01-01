@@ -1,0 +1,28 @@
+{
+  "version": "1.2.0",
+  "released_at": "2027-01-01",
+  "notes_url": "https://github.com/Sorucan/SARECUT-Releases/releases/tag/v1.2.0",
+  "downloads": {
+    "android_apk": {
+      "file_name": "SARECUT.apk",
+      "size_bytes": 167273509,
+      "size_human": "160 MB",
+      "sha256": "854567eb30df4acabd48d6f40576259d34742c722ce47cc0ec6c5606c740786f",
+      "url": "https://github.com/Sorucan/SARECUT-Releases/releases/download/v1.2.0/SARECUT.apk"
+    },
+    "windows_installer": {
+      "file_name": "SARECUT-Setup-1.2.0.exe",
+      "size_bytes": 92523276,
+      "size_human": "89 MB",
+      "sha256": "87eb7da8bd30a7fb4dacfefe19620cad069b8e8435808033fafb833890ae8b5f",
+      "url": "https://github.com/Sorucan/SARECUT-Releases/releases/download/v1.2.0/SARECUT-Setup-1.2.0.exe"
+    },
+    "windows_portable": {
+      "file_name": "SARECUT-1.2.0-portable.zip",
+      "size_bytes": 134981616,
+      "size_human": "129 MB",
+      "sha256": "2a203190bc943efa37da69cd34878e573bcdd575318dca26719f4a7fd79945db",
+      "url": "https://github.com/Sorucan/SARECUT-Releases/releases/download/v1.2.0/SARECUT-1.2.0-portable.zip"
+    }
+  }
+}
