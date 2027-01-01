@@ -9,7 +9,6 @@
 - **Android (APK universal, Android 11–14):** [SARECUT.apk](https://github.com/Sorucan/SARECUT-Releases/releases/download/v1.2.0/SARECUT.apk) — 160 MB
 - **Windows (installer 64-bit):** [SARECUT-Setup-1.2.0.exe](https://github.com/Sorucan/SARECUT-Releases/releases/download/v1.2.0/SARECUT-Setup-1.2.0.exe) — 89 MB
 - **Windows (portable):** [SARECUT-1.2.0-portable.zip](https://github.com/Sorucan/SARECUT-Releases/releases/download/v1.2.0/SARECUT-1.2.0-portable.zip) — 129 MB
-- **Paket bahasa Aksara Sunda:** [SARECUT_AKSARA_SUNDA_LANGUAGE_PACK.zip](https://github.com/Sorucan/SARECUT-Releases/releases/download/v1.2.0/SARECUT_AKSARA_SUNDA_LANGUAGE_PACK.zip)
 
 Website resmi: https://sorucan.github.io/SARECUT-Releases/
 
@@ -22,7 +21,6 @@ Catatan rilis lengkap: https://github.com/Sorucan/SARECUT-Releases/releases/tag/
 | SARECUT.apk | 167273509 | `854567eb30df4acabd48d6f40576259d34742c722ce47cc0ec6c5606c740786f` |
 | SARECUT-Setup-1.2.0.exe | 92523276 | `87eb7da8bd30a7fb4dacfefe19620cad069b8e8435808033fafb833890ae8b5f` |
 | SARECUT-1.2.0-portable.zip | 134981616 | `2a203190bc943efa37da69cd34878e573bcdd575318dca26719f4a7fd79945db` |
-| SARECUT_AKSARA_SUNDA_LANGUAGE_PACK.zip | 72665 | `7f5796df61a74e9aac239f84a3ef2f3e2c00edd3715636af48dec76475517d87` |
 
 ## Persyaratan
 
